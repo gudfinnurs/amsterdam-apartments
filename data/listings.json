@@ -516,10 +516,13 @@
     "lat": null,
     "lng": null,
     "distance_km": null,
-    "photo_url": null,
-    "photo_urls": null,
+    "photo_url": "https://casco-media-prod.global.ssl.fastly.net/listings/api/media/289ee55b-f54e-55c0-b908-add247161c64/6875e54a-37fe-5889-841d-6b02bd8f077c?original_uri=https%3A%2F%2Fwww.verhuurtbeter.nl%2Fafb%2F1280x%2Fobt-007165-4638587-694.jpg&amp;sig=dce2134dbf8d60748b9793184dac6f525fbfe936ebfe42e25c9eac54f83cb4bd&amp;width=1200&amp;auto=webp&amp;height=800&amp;fit=crop",
+    "photo_urls": [
+      "https://casco-media-prod.global.ssl.fastly.net/listings/api/media/289ee55b-f54e-55c0-b908-add247161c64/6875e54a-37fe-5889-841d-6b02bd8f077c?original_uri=https%3A%2F%2Fwww.verhuurtbeter.nl%2Fafb%2F1280x%2Fobt-007165-4638587-694.jpg&amp;sig=dce2134dbf8d60748b9793184dac6f525fbfe936ebfe42e25c9eac54f83cb4bd&amp;width=1200&amp;auto=webp&amp;height=800&amp;fit=crop",
+      "https://casco-media-prod.global.ssl.fastly.net/listings/api/media/289ee55b-f54e-55c0-b908-add247161c64/6875e54a-37fe-5889-841d-6b02bd8f077c?original_uri=https%3A%2F%2Fwww.verhuurtbeter.nl%2Fafb%2F1280x%2Fobt-007165-4638587-694.jpg&sig=dce2134dbf8d60748b9793184dac6f525fbfe936ebfe42e25c9eac54f83cb4bd&width=600&auto=webp"
+    ],
     "available_from": null,
-    "min_contract": null
+    "min_contract": "2 months"
   },
   {
     "date_found": "2026-09-04",
