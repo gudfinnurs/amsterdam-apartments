@@ -498,10 +498,12 @@
     "lat": null,
     "lng": null,
     "distance_km": null,
-    "photo_url": null,
-    "photo_urls": null,
-    "available_from": null,
-    "min_contract": null
+    "photo_url": "https://www.pararius.com/frontend/assets/Website/Pararius/BrandIcons/OpenGraphLogo-JWYLR3XN.png",
+    "photo_urls": [
+      "https://www.pararius.com/frontend/assets/Website/Pararius/BrandIcons/OpenGraphLogo-JWYLR3XN.png"
+    ],
+    "available_from": "&quot;,&quot;interaction_id&quot;:&",
+    "min_contract": "2 months"
   },
   {
     "date_found": "2026-08-29",
